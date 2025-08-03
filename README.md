@@ -1,17 +1,6 @@
-## Hi, I'm Malli ✨
-
-🎓 Computer Science Student at Binghamton University
-🧠 Currently working as a Data Scientist and Quant Researcher at Glenbrook Trading 📈
-
-Projects:
-
-👨🏻‍💻WaveLM-based Speech Recognition: Improved model accuracy with attention + transfer learning
-👨🏻‍💻Traffic Classification: Real-time anomaly detection using optimized ML models
-👨🏻‍💻Stock Market Sentiment Analysis: NLP + dashboard + toxicity filtering via APIs
-
 
 # 💫 About Me:
-🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact## Hi, I'm Malli ✨<br><br>🎓 Computer Science Student at Binghamton University<br>🧠 Currently working as a Data Scientist and Quant Researcher at Glenbrook Trading 📈<br><br>Projects:<br><br>👨🏻‍💻WaveLM-based Speech Recognition: Improved model accuracy with attention + transfer learning<br>👨🏻‍💻Traffic Classification: Real-time anomaly detection using optimized ML models<br>👨🏻‍💻Stock Market Sentiment Analysis: NLP + dashboard + toxicity filtering via APIs
+## Hi, I'm Malli ✨<br><br>🎓 Computer Science Student at Binghamton University<br>🧠 Currently working as a Data Scientist and Quant Researcher at Glenbrook Trading 📈<br><br>Projects:<br><br>👨🏻‍💻WaveLM-based Speech Recognition: Improved model accuracy with attention + transfer learning<br>👨🏻‍💻Traffic Classification: Real-time anomaly detection using optimized ML models<br>👨🏻‍💻Stock Market Sentiment Analysis: NLP + dashboard + toxicity filtering via APIs
 
 
 ## 🌐 Socials:
